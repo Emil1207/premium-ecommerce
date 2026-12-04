@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Atelier Vela — fictional premium lifestyle objects. Portfolio demonstration.">
+  <title>Atelier Vela — Objects for the considered home</title>
+  <link rel="preconnect" href="https://images.unsplash.com"><link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="notice">Portfolio demo — fictional products, no transactions are processed. <button data-cart-open>View demo bag</button></div>
+  <header class="site-header" id="top">
+    <button class="mobile-menu" aria-label="Open menu" aria-expanded="false">☰</button>
+    <a class="wordmark" href="#top" aria-label="Atelier Vela home">ATELIER <i>VELA</i></a>
+    <nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#story">Our approach</a><a href="#journal">Journal</a></nav>
+    <div class="header-tools"><button class="icon-btn" data-search-open aria-label="Search products">⌕</button><button class="icon-btn" data-wishlist-open aria-label="Open wishlist">♡<span class="count wishlist-count">0</span></button><button class="bag" data-cart-open>Bag <span class="cart-count">0</span></button></div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-copy reveal"><p class="eyebrow">Autumn / Winter 2026</p><h1>Made for the<br><em>quietly</em> curious.</h1><p class="lede">Objects, layers and rituals for rooms that hold a little more of you.</p><a class="link-arrow" href="#shop">Explore the collection <span>↘</span></a></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1700&q=85" alt="Warm, sunlit minimal living room" loading="eager"><p>Vela House, Lisbon — 2026</p></div>
+    </section>
+
+    <section class="manifesto"><p class="eyebrow">A slower standard</p><h2>Useful objects. Enduring materials.<br>Nothing loud.</h2><a class="round-link" href="#story">Read our story <span>→</span></a></section>
+
+    <section class="categories" aria-label="Shop categories">
+      <a href="#shop" data-category-link="Textiles"><img src="https://images.unsplash.com/photo-1583845112203-454c7a3e3a6b?auto=format&fit=crop&w=900&q=80" alt="A linen textile"><span>Textiles <b>↗</b></span></a>
+      <a href="#shop" data-category-link="Objects"><img src="https://images.unsplash.com/photo-1565191999001-551c187427bb?auto=format&fit=crop&w=900&q=80" alt="Ceramic vessels"><span>Objects <b>↗</b></span></a>
+      <a href="#shop" data-category-link="Wear"><img src="https://images.unsplash.com/photo-1523779917675-b6ed3a42a561?auto=format&fit=crop&w=900&q=80" alt="Natural cotton clothing"><span>Wear <b>↗</b></span></a>
+    </section>
+
+    <section class="shop-section" id="shop">
+      <div class="section-head"><div><p class="eyebrow">The edit</p><h2>New arrivals</h2></div><button class="filter-toggle" aria-expanded="false">Filter & sort <span>+</span></button></div>
+      <div class="filters" hidden>
+        <label>Category <select id="category-filter"><option value="All">All pieces</option><option>Textiles</option><option>Objects</option><option>Wear</option></select></label>
+        <label>Sort <select id="sort-filter"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name: A–Z</option></select></label>
+        <button class="text-button" id="clear-filters">Clear filters</button>
+      </div>
+      <p class="result-count" aria-live="polite"></p><div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="editorial" id="story"><div class="editorial-image"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=80" alt="A restful neutral-toned room"></div><div class="editorial-copy"><p class="eyebrow">Our material language</p><h2>There is beauty in the things that get better with time.</h2><p>Atelier Vela is a fictional independent studio imagining fewer, more meaningful things. We choose natural fibres, considered forms and a palette taken from places we return to.</p><a class="link-arrow" href="#journal">Inside the atelier <span>↘</span></a></div></section>
+    <section class="journal" id="journal"><div><p class="eyebrow">From the journal</p><h2>Notes from<br>the everyday.</h2><a class="link-arrow" href="#top">View all stories <span>↗</span></a></div><article><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=800&q=80" alt="Carefully arranged workspace"><p class="eyebrow">Field notes / 07</p><h3>The generous discipline of less</h3></article></section>
+    <section class="newsletter"><div><p class="eyebrow">A note, occasionally</p><h2>Small things worth knowing.</h2></div><form id="newsletter-form" novalidate><label class="sr-only" for="email">Email address</label><input id="email" type="email" placeholder="Your email address" required><button aria-label="Subscribe">→</button><p class="form-message" aria-live="polite"></p></form></section>
+  </main>
+  <footer><a class="wordmark" href="#top">ATELIER <i>VELA</i></a><div><a href="#shop">Shop</a><a href="#story">About</a><a href="#journal">Journal</a></div><p>© 2026 Atelier Vela. A fictional portfolio concept.</p><a href="#top">Back to top ↑</a></footer>
+
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-head"><h2>Your bag <small>(demo)</small></h2><button class="close" aria-label="Close bag">×</button></div><div class="drawer-items"></div><div class="drawer-bottom"><div class="subtotal"><span>Subtotal</span><strong>$0</strong></div><p>Taxes and delivery calculated at the fictional checkout.</p><button class="primary demo-checkout">Proceed to demo checkout →</button></div></aside>
+  <aside class="drawer" id="wishlist-drawer" aria-label="Wishlist" aria-hidden="true"><div class="drawer-head"><h2>Your saved pieces</h2><button class="close" aria-label="Close wishlist">×</button></div><div class="wishlist-items"></div></aside>
+  <div class="overlay"></div>
+  <dialog id="product-dialog"><button class="close modal-close" aria-label="Close product">×</button><div class="product-detail"></div></dialog>
+  <dialog id="search-dialog"><button class="close search-close" aria-label="Close search">×</button><p class="eyebrow">Find a piece</p><label class="sr-only" for="search-input">Search the collection</label><input id="search-input" type="search" placeholder="Search objects, textiles, wear…"><div id="search-results"></div></dialog>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body></html>
